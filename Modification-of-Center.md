@@ -1,0 +1,1 @@
+Some variation of the centre of the molecule has been carried out in the exploration of the South (three amide-based analogs) ([see also the published paper](http://dx.doi.org/10.1371/journal.pone.0111782)). Further variation was carried out internally at GSK and this will be published soon.
