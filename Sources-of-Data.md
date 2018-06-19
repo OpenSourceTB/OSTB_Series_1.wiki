@@ -2,7 +2,7 @@
 
 [Master List of all OSTB compounds](http://tinyurl.com/OSTBCompounds)
 
-[Jessica Baiget's Lab Notebook for Her Sydney Work](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/MTI2LjF8NjU1Lzk3L1RyZWVOb2RlLzQyNjE1NzcyMDR8MzIwLjE=)
+[Jessica Baiget's Lab Notebook for Her Sydney Work](https://au-mynotebook.labarchives.com/share/Jessica%2520Baiget%2520Gonzalez/MTI2LjF8NjU1Lzk3L1RyZWVOb2RlLzQyNjE1NzcyMDR8MzIwLjE=) (Short version: https://tinyurl.com/OSTB-Jessica-Baiget)
 
 ### Papers
 
