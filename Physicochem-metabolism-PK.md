@@ -1,0 +1,1 @@
+Details of the assessment of the metabolic, solubility and PK properties of the series will be published in a paper that has been submitted for publication.
