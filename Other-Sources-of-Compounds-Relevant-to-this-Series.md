@@ -1,0 +1,1 @@
+This is the place to note other known compounds with structural similarities to the Spiro series, particularly those that have not yet been evaluated for anti-tubercular activity.
